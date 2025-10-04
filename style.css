@@ -1,0 +1,65 @@
+*{
+    margin:0%;
+    padding:0%;
+
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: blanchedalmond;
+    margin: 20px;
+}
+.shape{
+    justify-content: center;
+   
+}
+#box{
+    height: 200px;
+    width: 200px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    margin-bottom: 45px;
+    
+
+}
+#diamond{
+    height: 200px;
+    width: 200px;
+    transform: rotate(45deg);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 20px;
+    border: 1px solid black;
+}
+#circle{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    border: 1px solid black;
+}
+#diamond h1{
+    transform: (-45deg);
+}
+#box:hover{
+    background-color: red;
+}
+#diamond:hover{
+    background-color: blue;
+}
+#circle:hover{
+    background-color: green;
+}
